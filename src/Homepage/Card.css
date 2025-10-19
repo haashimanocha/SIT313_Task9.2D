@@ -1,0 +1,33 @@
+.card {
+  width: 250px;           
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;     
+  background: white;
+  margin: 30px;
+}
+
+.card .image img {
+  width: 100%;
+  height: 150px;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.card .description {
+  font-size: 14px;
+  color: #555;
+  margin: 6px;
+}
+
+.card .author {
+  font-size: 13px;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #333;
+}

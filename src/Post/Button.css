@@ -1,0 +1,30 @@
+
+.class11 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.class11 p {
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.class12 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+input[type="radio"] {
+  accent-color: #0078d7; 
+}
+
+.post-type {
+  margin-left: 4px;
+  color: #444;
+  font-weight: 500;
+}

@@ -1,0 +1,40 @@
+.upload-container {
+  display: flex;
+  
+}
+
+.upload-label {
+  margin-bottom: 4px;
+  font-size: 16px;
+font-weight: bold;
+}
+
+
+.upload-btn {
+padding: 4px;
+    margin-left: 3px;
+    font-weight: bolder;
+      background: rgb(76, 130, 245);
+      border: 2px;
+      border-radius: 2px;
+   
+}
+
+.u {                  
+  width: 400px;   
+  height: 24px;
+  margin-left: 6px; 
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background: #eee;
+}
+
+.b{
+    padding: 4px;
+    margin-left: 3px;
+    font-weight: bolder;
+    background: rgb(76, 130, 245);
+       border: 2px;
+      border-radius: 2px;
+    
+}

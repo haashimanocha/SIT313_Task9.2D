@@ -1,0 +1,38 @@
+.navbar0
+{
+    background: gray;
+    display: flex;
+     align-items: center;
+  margin: 8px;
+  padding: 1px;
+
+}
+.main0
+{
+     font-weight: bold;
+     margin: 1px;
+}
+
+
+.search0 {
+  flex: 1; 
+  margin-right: 4px;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  padding: 4px;
+}
+
+.search0 input {
+  width: 100%; 
+  padding: 1px;
+
+}
+
+
+.s0
+{
+    background-color: rgb(203, 192, 192);
+    padding: 3px;
+    font-weight: bolder;
+    margin-left: 8px;
+}

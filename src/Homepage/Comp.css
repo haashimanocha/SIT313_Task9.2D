@@ -1,0 +1,11 @@
+.h{
+    background-color: gray;
+    border-radius: 2px;
+    border: 1px solid rounded #ccc;
+      display: flex;
+    justify-content: center;
+    padding: 4px;
+    width: 16%;
+    align-items: center;
+    margin: auto;
+}

@@ -1,0 +1,24 @@
+  .tit-container {
+  display: flex;
+  gap: 10px;
+  margin: 5px 0;
+  padding: 1px;
+
+}
+
+.tit-label {
+  font-weight: bold;
+  
+} 
+
+ .tit-input {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 1px;      
+  padding: 1px;    
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: inherit;
+}

@@ -1,0 +1,31 @@
+
+.ArticleList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+.ArticleList .image-uploader-container {
+  margin-top: -4px;
+  margin-bottom: -4px;
+}
+
+
+input[type="text"],
+textarea {
+  font-size: 0.9rem;
+  padding: 8px 10px;
+}
+button.post {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  align-self: flex-end; 
+  transition: background 0.25s ease;
+  margin-top: 10px;
+}

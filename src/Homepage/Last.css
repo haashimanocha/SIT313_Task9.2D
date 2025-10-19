@@ -1,0 +1,33 @@
+.p
+{
+    margin-top: -20px;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+
+
+.p .t1
+{
+    margin-left: 300px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.p .t2
+{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+     margin-bottom: 20px;
+}
+
+
+.p .t3
+{
+    margin-right: 300px;
+    margin-top: 30px;
+     margin-bottom: 20px;
+}

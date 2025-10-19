@@ -1,0 +1,16 @@
+function Input(props) {
+  return (
+    <input
+      {...props}
+      style={{
+        padding: "10px",
+        borderRadius: "8px",
+        border: "1px solid #ccc",
+        width: "250px",
+        marginBottom: "10px"
+      }}
+    />
+  );
+}
+
+export default Input;

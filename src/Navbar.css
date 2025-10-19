@@ -1,0 +1,71 @@
+.navbar111
+{
+    background: gray;
+    display: flex;
+     align-items: center;
+  
+  padding: 1px;
+ 
+
+}
+.main
+{
+     font-weight: bold;
+}
+
+
+.search {
+  flex: 1; 
+  margin-bottom: 12px;
+
+ 
+}
+
+.search input {
+  width: 100%; 
+  padding: 6px;
+   margin-top: 20px;
+
+}
+
+.class112 button
+
+{
+    margin-right: 20px;
+    margin-left: 20px;
+    padding: 10px;
+    font-weight: bolder;
+ 
+}
+.class111 button
+{
+    margin-right: 10px;
+      padding: 10px;
+      font-weight: bolder;
+
+}
+.class113 button
+{
+    margin-right: 10px;
+      padding: 10px;
+      font-weight: bolder;
+
+}
+
+.class114 button
+{
+    margin-right: 10px;
+      padding: 10px;
+      font-weight: bolder;
+
+}
+
+
+.class115 button
+{
+    margin-right: 10px;
+      padding: 10px;
+      font-weight: bolder;
+
+}
+

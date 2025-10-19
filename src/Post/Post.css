@@ -1,0 +1,63 @@
+
+.post-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f3f4f6;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-title {
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  width: 100%;
+}
+
+.editor-preview {
+  display: flex;
+  gap: 20px;
+}
+
+.editor-section, .preview-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.editor-section h3, .preview-section h3 {
+  margin: 0;
+}
+
+.markdown-preview {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 250px;
+  background: #fff;
+  overflow-y: auto;
+}
+
+.submit-btn {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #4338ca;
+}
