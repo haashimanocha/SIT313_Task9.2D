@@ -1,4 +1,5 @@
-const stripe = require("stripe")("sk_test_51SJaT1Qq0jxu5wjoFFTSvFyK5KRMw7OPDGa0FDOZ0ow4AG0W2kHOdxcix7kOOa6E3ynlz2oYdSv2szNwK1OkWKZ700bBp8tkBW");
+const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
+
 
 exports.handler = async (event) => {
   const { amount } = JSON.parse(event.body);

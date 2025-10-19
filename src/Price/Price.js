@@ -5,8 +5,8 @@ import { loadStripe } from "@stripe/stripe-js";
 import { Elements } from "@stripe/react-stripe-js";
 import CheckoutForm from "./CheckoutForm";
 import "./Price.css"; // import CSS file
+const stripePromise = loadStripe(process.env.REACT_APP_STRIPE_PUBLIC_KEY);
 
-const stripePromise = loadStripe("pk_test_51SJaT1Qq0jxu5wjoxpzUGqepQnfKNjNQm1EKsK5aEFbw7TCIPjmZDZ2j5yVtvSaG8VvFMjBE9UMqvzI5UYd1GpGx00cdBhl5VK");
 
 function Price() {
   return (
